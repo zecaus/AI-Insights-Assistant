@@ -1,0 +1,51 @@
+movie_id,title,genre,release_date,budget,revenue,rating,status
+1,Stellar Run,Sci-Fi,2025-01-15,45000000,182000000,8.4,Released
+2,Dark Orbit,Sci-Fi,2025-02-20,62000000,210000000,7.9,Released
+3,Last Kingdom,Action,2025-03-10,55000000,175000000,8.1,Released
+4,Neon Pulse,Thriller,2025-01-22,30000000,98000000,7.6,Released
+5,Whispers in the Dark,Horror,2025-04-05,18000000,72000000,7.2,Released
+6,The Comedy Club,Comedy,2025-02-14,22000000,35000000,5.8,Released
+7,Laugh Track,Comedy,2025-03-28,15000000,21000000,5.2,Released
+8,Forever After,Romance,2025-01-30,28000000,89000000,7.8,Released
+9,Code Breaker,Thriller,2025-04-12,40000000,145000000,8.0,Released
+10,Ocean's Dream,Adventure,2025-02-08,50000000,168000000,7.5,Released
+11,Silent Witness,Drama,2025-03-15,25000000,92000000,8.3,Released
+12,Galaxy Force,Sci-Fi,2025-04-01,70000000,195000000,7.7,Released
+13,Midnight Run,Action,2025-01-05,48000000,156000000,7.4,Released
+14,The Last Laugh,Comedy,2025-04-18,20000000,28000000,5.5,Released
+15,Crimson Tide,Thriller,2025-02-25,35000000,112000000,7.9,Released
+16,Heartstrings,Romance,2025-03-01,18000000,65000000,7.1,Released
+17,Wild Frontier,Adventure,2025-01-18,42000000,138000000,7.6,Released
+18,Echo Chamber,Drama,2025-04-08,22000000,78000000,8.0,Released
+19,Frostbite,Horror,2025-02-12,16000000,58000000,6.9,Released
+20,Starfall,Sci-Fi,2025-03-20,58000000,187000000,8.2,Released
+21,The Heist,Action,2025-04-15,52000000,162000000,7.8,Released
+22,Funny Business,Comedy,2025-01-25,12000000,18000000,4.9,Released
+23,Love in Paris,Romance,2025-02-14,24000000,82000000,7.3,Released
+24,Deep Blue,Adventure,2025-03-05,38000000,121000000,7.4,Released
+25,Shadow Play,Thriller,2025-04-22,33000000,105000000,7.7,Released
+26,Broken Mirror,Drama,2025-01-12,20000000,68000000,8.1,Released
+27,Phantom Realm,Horror,2025-02-28,14000000,45000000,6.5,Released
+28,Velocity,Action,2025-03-18,60000000,198000000,8.0,Released
+29,Solar Wind,Sci-Fi,2025-04-10,55000000,172000000,7.8,Released
+30,Jester's Court,Comedy,2025-01-08,17000000,24000000,5.1,Released
+31,Eternal Flame,Romance,2025-02-22,26000000,91000000,7.6,Released
+32,Summit Peak,Adventure,2025-03-12,44000000,149000000,7.9,Released
+33,Night Crawler,Thriller,2025-04-02,29000000,96000000,7.5,Released
+34,Unspoken,Drama,2025-01-20,19000000,72000000,8.4,Released
+35,The Abyss Returns,Horror,2025-02-18,20000000,62000000,7.0,Released
+36,Iron Veil,Action,2025-03-25,58000000,185000000,8.2,Released
+37,Cosmic Dawn,Sci-Fi,2025-04-06,65000000,205000000,8.5,Released
+38,Stand Up or Shut Up,Comedy,2025-01-28,14000000,19000000,4.7,Released
+39,Tropical Storm,Adventure,2025-02-10,36000000,115000000,7.3,Released
+40,Red Line,Thriller,2025-03-08,31000000,102000000,7.6,Released
+41,Glass Heart,Romance,2025-04-20,21000000,76000000,7.4,Released
+42,Legacy,Drama,2025-01-15,23000000,85000000,8.0,Released
+43,Wrath of Titans,Action,2025-02-05,68000000,220000000,8.3,Released
+44,Nebula Rising,Sci-Fi,2025-03-22,72000000,230000000,8.6,Released
+45,Punchline,Comedy,2025-04-14,16000000,22000000,5.0,Released
+46,Wanderlust,Adventure,2025-01-10,40000000,132000000,7.7,Released
+47,Descent,Horror,2025-02-24,15000000,52000000,6.8,Released
+48,The Informant,Thriller,2025-03-30,34000000,118000000,7.8,Released
+49,Dreamscape,Drama,2025-04-25,27000000,94000000,8.2,Released
+50,Aurora,Sci-Fi,2025-01-02,50000000,165000000,7.9,Released

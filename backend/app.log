@@ -1,0 +1,101 @@
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.sql_service | SQL Service initialized with database: ./data/entertainment.db
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:04:50 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:04:52 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:06:06 | [32mINFO[0m | insights_assistant.auth | Authenticated request: POST /api/chat
+2026-04-30 22:06:07 | [32mINFO[0m | insights_assistant.router.chat | Chat request: 'What recommendations would you give for leadership?...'
+2026-04-30 22:06:07 | [32mINFO[0m | insights_assistant.sql_service | SQL Service initialized with database: ./data/entertainment.db
+2026-04-30 22:06:10 | [32mINFO[0m | insights_assistant.pdf_service | ChromaDB initialized. Collection 'internal_documents' has 30 documents.
+2026-04-30 22:06:10 | [32mINFO[0m | insights_assistant.csv_service | Loaded movies.csv: 50 rows
+2026-04-30 22:06:10 | [32mINFO[0m | insights_assistant.csv_service | Loaded viewers.csv: 100 rows
+2026-04-30 22:06:10 | [32mINFO[0m | insights_assistant.csv_service | Loaded watch_activity.csv: 3200 rows
+2026-04-30 22:06:10 | [32mINFO[0m | insights_assistant.csv_service | Loaded reviews.csv: 100 rows
+2026-04-30 22:06:10 | [32mINFO[0m | insights_assistant.csv_service | Loaded marketing_spend.csv: 60 rows
+2026-04-30 22:06:10 | [32mINFO[0m | insights_assistant.csv_service | Loaded regional_performance.csv: 75 rows
+2026-04-30 22:06:10 | [32mINFO[0m | insights_assistant.orchestrator | AI Orchestrator initialized
+2026-04-30 22:06:16 | [31mERROR[0m | insights_assistant.orchestrator | Orchestrator error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:10:48 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:10:49 | [32mINFO[0m | insights_assistant.auth | Authenticated request: POST /api/chat
+2026-04-30 22:10:49 | [32mINFO[0m | insights_assistant.router.chat | Chat request: 'What recommendations would you give for leadership?...'
+2026-04-30 22:10:52 | [31mERROR[0m | insights_assistant.orchestrator | Orchestrator error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.sql_service | SQL Service initialized with database: ./data/entertainment.db
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:18:21 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:18:22 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/genres
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT genre FROM movies ORDER BY genre...
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 8 rows returned
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.auth | Authenticated request: GET /api/data/regions
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.security | SQL query validated: SELECT DISTINCT city FROM regional_performance ORDER BY city...
+2026-04-30 22:18:23 | [32mINFO[0m | insights_assistant.sql_service | Query executed successfully: 14 rows returned
+2026-04-30 22:18:24 | [32mINFO[0m | insights_assistant.auth | Authenticated request: POST /api/chat
+2026-04-30 22:18:24 | [32mINFO[0m | insights_assistant.router.chat | Chat request: 'Compare Dark Orbit vs Last Kingdom...'
+2026-04-30 22:18:25 | [32mINFO[0m | insights_assistant.sql_service | SQL Service initialized with database: ./data/entertainment.db
+2026-04-30 22:18:26 | [32mINFO[0m | insights_assistant.pdf_service | ChromaDB initialized. Collection 'internal_documents' has 30 documents.
+2026-04-30 22:18:26 | [32mINFO[0m | insights_assistant.csv_service | Loaded movies.csv: 50 rows
+2026-04-30 22:18:26 | [32mINFO[0m | insights_assistant.csv_service | Loaded viewers.csv: 100 rows
+2026-04-30 22:18:26 | [32mINFO[0m | insights_assistant.csv_service | Loaded watch_activity.csv: 3200 rows
+2026-04-30 22:18:26 | [32mINFO[0m | insights_assistant.csv_service | Loaded reviews.csv: 100 rows
+2026-04-30 22:18:26 | [32mINFO[0m | insights_assistant.csv_service | Loaded marketing_spend.csv: 60 rows
+2026-04-30 22:18:26 | [32mINFO[0m | insights_assistant.csv_service | Loaded regional_performance.csv: 75 rows
+2026-04-30 22:18:26 | [32mINFO[0m | insights_assistant.orchestrator | AI Orchestrator initialized
+2026-04-30 22:18:29 | [31mERROR[0m | insights_assistant.orchestrator | Orchestrator error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}

@@ -1,0 +1,178 @@
+.chat-message {
+  display: flex;
+  gap: var(--space-sm);
+  padding: var(--space-md) var(--space-lg);
+  transition: background var(--transition-fast);
+}
+
+.chat-message.user {
+  background: transparent;
+}
+
+.chat-message.assistant {
+  background: var(--bg-secondary);
+  border-left: 2px solid var(--accent-primary);
+}
+
+.chat-message.error {
+  border-left-color: var(--error);
+}
+
+.message-avatar {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-avatar {
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.ai-avatar {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(168, 85, 247, 0.2));
+  color: var(--accent-primary);
+  border: 1px solid var(--border-accent);
+}
+
+.message-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.message-content {
+  font-size: var(--font-size-md);
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+.message-content h2, .message-content h3, .message-content h4 {
+  margin-top: var(--space-sm);
+  margin-bottom: var(--space-xs);
+  color: var(--text-accent);
+  font-weight: 600;
+}
+
+.message-content h2 { font-size: 1.1rem; }
+.message-content h3 { font-size: 1rem; }
+.message-content h4 { font-size: 0.95rem; }
+
+.message-content p {
+  margin-bottom: 4px;
+}
+
+.message-content li {
+  margin-left: var(--space-lg);
+  margin-bottom: 2px;
+  list-style: disc;
+}
+
+.message-content strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Sources */
+.message-sources {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-color);
+}
+
+.sources-label {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Tool Trace */
+.message-trace {
+  margin-top: var(--space-sm);
+}
+
+.trace-toggle {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.65rem;
+  font-family: var(--font-family);
+  cursor: pointer;
+  padding: 2px 0;
+  transition: color var(--transition-fast);
+}
+
+.trace-toggle:hover {
+  color: var(--text-secondary);
+}
+
+.trace-details {
+  margin-top: var(--space-xs);
+  padding: var(--space-sm);
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+}
+
+.trace-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 4px 0;
+  font-size: 0.7rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.trace-item:last-child {
+  border-bottom: none;
+}
+
+.trace-tool {
+  font-weight: 600;
+  color: var(--accent-primary);
+  min-width: 100px;
+  font-family: 'Courier New', monospace;
+}
+
+.trace-input {
+  color: var(--text-secondary);
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.trace-output {
+  color: var(--success);
+  min-width: 120px;
+}
+
+.trace-time {
+  color: var(--text-muted);
+  min-width: 50px;
+  text-align: right;
+}
+
+.message-time {
+  display: block;
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  margin-top: var(--space-xs);
+}

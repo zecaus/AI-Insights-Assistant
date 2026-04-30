@@ -1,0 +1,26 @@
+.source-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  background: color-mix(in srgb, var(--badge-color) 15%, transparent);
+  border: 1px solid color-mix(in srgb, var(--badge-color) 30%, transparent);
+  border-radius: var(--radius-full);
+  font-size: 0.65rem;
+  color: var(--badge-color);
+  font-weight: 500;
+  cursor: default;
+  transition: all var(--transition-fast);
+}
+
+.source-badge:hover {
+  background: color-mix(in srgb, var(--badge-color) 25%, transparent);
+}
+
+.source-icon {
+  font-size: 0.7rem;
+}
+
+.source-label {
+  white-space: nowrap;
+}

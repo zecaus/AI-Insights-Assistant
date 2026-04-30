@@ -1,0 +1,14 @@
+openai
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+pandas
+chromadb
+PyPDF2
+reportlab
+sqlalchemy
+aiosqlite
+python-dotenv
+httpx
